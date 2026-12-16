@@ -1,0 +1,15 @@
+<project xmlns="http://apache.org" xmlns:xsi="http://w3.org" xsi:schemaLocation="http://apache.org http://apache.org">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.ecommerce</groupId>
+  <artifactId>EcommerceProject</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  
+<dependencies>
+<dependency>
+    <groupId>org.testng</groupId>
+    <artifactId>testng</artifactId>
+    <version>7.11.0</version>
+    <scope>test</scope>
+</dependency>
+</dependencies>
+</project>
